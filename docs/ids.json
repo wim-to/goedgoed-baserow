@@ -1,0 +1,114 @@
+{
+  "database": { "id": 885429, "name": "Budgettracker Goed Goed" },
+  "application": { "id": 885456, "name": "Budgettracker" },
+  "dashboard": { "id": 885435, "name": "Overzicht Goed Goed" },
+  "automation": {
+    "id": 885436,
+    "name": "Budgettracker automatisaties",
+    "workflows": { "Gewonnen deal omzetten": 76241 }
+  },
+  "tables": {
+    "Bedrijven": {
+      "id": 1370270,
+      "fields": {
+        "Naam": 12933178, "Ondernemingsnummer": 12933189, "Adres": 12933190, "E-mail facturatie": 12933191,
+        "ClickUp-folder-ID": 12933192, "HubSpot-ID": 12933193, "Notities": 12933194, "Personen": 12933200,
+        "Budgetten": 12933217, "Projecten": 12933228, "Facturen": 12933250, "Deals": 12933291,
+        "Te factureren": 12933411, "Gefactureerd": 12933412, "Actieve budgetten": 12933413, "Budgetten met signaal": 12933414
+      }
+    },
+    "Personen": {
+      "id": 1370271,
+      "fields": {
+        "Naam": 12933179, "Functie": 12933195, "E-mail": 12933196, "Telefoon": 12933197,
+        "HubSpot-ID": 12933198, "Bedrijf": 12933199, "Deals": 12933293
+      }
+    },
+    "Medewerkers": {
+      "id": 1370272,
+      "fields": {
+        "Naam": 12933180, "E-mail": 12933201, "Actief": 12933202, "ClickUp-user-ID": 12933203,
+        "Toggl-ID": 12933204, "Tijdsregistraties": 12933260
+      }
+    },
+    "Budgetten": {
+      "id": 1370273,
+      "fields": {
+        "Naam": 12933181, "Type": 12933205, "Vaste prijs": 12933206, "Uren": 12933207, "Uurtarief": 12933208,
+        "Bedrag": 12933209, "Startverbruik": 12933210, "Status": 12933211, "Startdatum": 12933212, "Einddatum": 12933213,
+        "Toggl-ID": 12933214, "Notities": 12933215, "Klant": 12933216, "Projecten": 12933230, "Orders": 12933240,
+        "Tijdsregistraties": 12933264, "Onkosten": 12933275, "Deals (order op dit budget)": 12933295, "Bron-deal": 12933297,
+        "Vorig budget": 12933324, "Eenheid": 12933325, "Klantnaam": 12933326, "Totaal": 12933327, "Verbruikt": 12933394,
+        "Resterend": 12933395, "% verbruikt": 12933396, "Signaal": 12933397, "Te factureren": 12933398,
+        "Gefactureerd": 12933399, "Stand": 12933400, "Controle": 12933401, "Soort budget": 12933402
+      }
+    },
+    "Prijslijst": {
+      "id": 1370274,
+      "fields": {
+        "Deliverable": 12933182, "Categorie": 12933218, "Prijs": 12933219, "Geraamde uren": 12933220,
+        "Actief": 12933221, "Omschrijving": 12933222, "Orders": 12933244, "Uurtarief raming": 12933331
+      }
+    },
+    "Projecten": {
+      "id": 1370275,
+      "fields": {
+        "Naam": 12933183, "Intern": 12933223, "Status": 12933224, "ClickUp-lijst-ID": 12933225, "ClickUp-link": 12933226,
+        "Klant": 12933227, "Standaardbudget": 12933229, "Orders": 12933242, "Tijdsregistraties": 12933262,
+        "Onkosten": 12933277, "Klantnaam": 12933329, "Soort project": 12933330, "Bestede uren": 12933407, "Controle": 12933408
+      }
+    },
+    "Orders": {
+      "id": 1370276,
+      "fields": {
+        "Naam": 12933184, "Aantal": 12933231, "Prijs": 12933232, "Raming uren": 12933233, "Vaste uren": 12933234,
+        "Status": 12933235, "Goedgekeurd op": 12933236, "Niet factureren": 12933237, "Notities": 12933238,
+        "Budget": 12933239, "Project": 12933241, "Prijslijstitem": 12933243, "Tijdsregistraties": 12933266,
+        "Bron-deal": 12933299, "Factuur": 12933322, "Budgettype": 12933332, "Klantnaam": 12933333,
+        "Uurtarief pakket": 12933334, "Stuks": 12933335, "Orderprijs": 12933336, "Geraamde uren": 12933337,
+        "Uren van pakket": 12933338, "Orderwaarde": 12933339, "Verbruik budget": 12933340, "Bestede uren": 12933341,
+        "Uren onder raming": 12933342, "Effectief uurtarief": 12933343, "Factuurbedrag": 12933366,
+        "Factuurstatus": 12933367, "Te factureren bedrag": 12933368, "Gefactureerd bedrag": 12933369, "Controle": 12933370
+      }
+    },
+    "Facturen": {
+      "id": 1370277,
+      "fields": {
+        "Nummer": 12933185, "GrandTotal-nummer": 12933245, "Factuurdatum": 12933246, "Status": 12933247,
+        "Notities": 12933248, "Klant": 12933249, "Tijdsregistraties": 12933268, "Onkosten": 12933279,
+        "Orders": 12933323, "Totaal": 12933403, "Uren op factuur": 12933404, "Klantnaam": 12933405, "Controle": 12933406
+      }
+    },
+    "Tijdsregistraties": {
+      "id": 1370278,
+      "fields": {
+        "Omschrijving": 12933186, "Datum": 12933251, "ClickUp-taak": 12933252, "ClickUp-taak-ID": 12933253,
+        "Duur": 12933254, "Niet aanrekenen": 12933255, "Herkomst": 12933256, "ClickUp-ID": 12933257,
+        "Notitie": 12933258, "Medewerker": 12933259, "Project": 12933261, "Urenpakket": 12933263, "Order": 12933265,
+        "Factuur": 12933267, "Klant": 12933371, "Soort project": 12933372, "Pakkettype": 12933373,
+        "Uurtarief": 12933374, "Verbruik budget": 12933375, "Factuurbedrag": 12933376, "Factuurstatus": 12933377,
+        "Te factureren bedrag": 12933378, "Gefactureerd bedrag": 12933379, "Controle": 12933380, "Soort": 12933381
+      }
+    },
+    "Onkosten": {
+      "id": 1370279,
+      "fields": {
+        "Omschrijving": 12933187, "Datum": 12933269, "Leverancier": 12933270, "Kostprijs": 12933271,
+        "Factureerbaar": 12933272, "Notitie": 12933273, "Budget": 12933274, "Project": 12933276, "Factuur": 12933278,
+        "Budgettype": 12933383, "Klantnaam": 12933384, "Uurtarief pakket": 12933385, "Uren": 12933386,
+        "Verbruik budget": 12933387, "Factuurbedrag": 12933388, "Factuurstatus": 12933389,
+        "Te factureren bedrag": 12933390, "Gefactureerd bedrag": 12933391, "Controle": 12933392
+      }
+    },
+    "Deals": {
+      "id": 1370280,
+      "fields": {
+        "Naam": 12933188, "Fase": 12933280, "Geschatte waarde": 12933281, "Omzetten naar": 12933282,
+        "Uren": 12933283, "Uurtarief": 12933284, "Aanvraagdatum": 12933285, "Beslissingsdatum": 12933286,
+        "ClickUp-ID": 12933287, "HubSpot-ID": 12933288, "Notities": 12933289, "Bedrijf": 12933290,
+        "Contactpersoon": 12933292, "Bestaand budget": 12933294, "Resulterend budget": 12933296,
+        "Resulterende order": 12933298, "Open": 12933409, "Controle": 12933410
+      }
+    }
+  }
+}
